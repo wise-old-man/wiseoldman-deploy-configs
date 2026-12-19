@@ -26,3 +26,6 @@ We also have a `check-config-drift.sh` script that we can run on either server t
 - pg_trgm: Provides functions for trigram matching (useful for fuzzy text search)
 - pgstattuple: Provides functions to obtain tuple-level statistics
 - pg_repack: Removes bloat from tables and indexes without requiring an exclusive lock
+
+## Postgres roles that MUST be manually created:
+- grafana_ro: used by the Grafana "Postgres" datasource. Run core/grafana-readonly-role.sql, then set its password to GF_POSTGRES_PASSWORD from core/.env.
